@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/navigation_messages">
+
+    <fragment
+        android:id="@+id/navigation_messages"
+        android:name="com.example.meshtalk.ui.messages.MessagesFragment"
+        android:label="Messages"
+        tools:layout="@layout/fragment_messages">
+        <action
+            android:id="@+id/action_messages_to_discovery"
+            app:destination="@id/navigation_discovery" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_notes"
+        android:name="com.example.meshtalk.ui.notes.NotesFragment"
+        android:label="Notes"
+        tools:layout="@layout/fragment_notes" />
+
+    <fragment
+        android:id="@+id/navigation_calls"
+        android:name="com.example.meshtalk.ui.calls.CallsFragment"
+        android:label="Calls"
+        tools:layout="@layout/fragment_calls" />
+
+    <fragment
+        android:id="@+id/navigation_discovery"
+        android:name="com.example.meshtalk.ui.discovery.DiscoveryFragment"
+        android:label="Discover"
+        tools:layout="@layout/fragment_discovery" />
+
+</navigation>

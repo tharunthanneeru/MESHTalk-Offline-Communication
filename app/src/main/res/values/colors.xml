@@ -1,5 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <color name="white">#FFFFFF</color>
+    <color name="nav_primary">#18C1C4</color>
+<color name="message_sent_bg">#BBF7D0</color>
+    <color name="message_sent_text">#065F46</color>
+<color name="message_received_bg">#F3F4F6</color>
+    <color name="message_received_text">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
     <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="black_soft">#1E293B</color>
+    <color name="border_soft">#E5E7EB</color>
+
+    <!-- Map missing colors used in layouts/selectors -->
+    <color name="colorPrimary">@color/nav_primary</color>
+    <color name="colorTextSecondary">@color/text_secondary</color>
+    <color name="colorTimestamp">@color/text_secondary</color>
 </resources>

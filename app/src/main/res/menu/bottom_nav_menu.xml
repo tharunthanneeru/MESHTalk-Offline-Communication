@@ -1,0 +1,21 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_messages"
+        android:icon="@android:drawable/ic_dialog_email" 
+        android:title="Messages" />
+
+    <item
+        android:id="@+id/navigation_notes"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="Notes" />
+
+    <item
+        android:id="@+id/navigation_calls"
+        android:icon="@android:drawable/ic_menu_call"
+        android:title="Calls" />
+
+    <item
+        android:id="@+id/navigation_discovery"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="Discover" />
+</menu>
